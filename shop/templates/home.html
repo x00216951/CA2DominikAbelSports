@@ -1,26 +1,22 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sports Shop</title>
-    <a href=""></a>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
     <h1>Choose the Sport You Want to Shop In</h1>
     <div class="buttons-container">
-        <a href="/basketball" class="button">
-            <img src="{% static 'images/basketball.jpg' %}" alt="Basketball">
-            <span>Basketball</span>
+        {% for sport in sports %}
+        <a href="/{{ sport.name|lower }}" class="img">
+            <img src="{{ sport.image.url }}" alt="{{ sport.name }}">
+            <span>{{ sport.name }}</span>
         </a>
-        <a href="/football" class="button">
-            <img src="{% static 'images/football.jpg' %}" alt="Football">
-            <span>Football</span>
-        </a>
-        <a href="/tennis" class="button">
-            <img src="{% static 'images/tennis.jpg' %}" alt="Tennis">
-            <span>Tennis</span>
-        </a>
+        {% endfor %}
     </div>
 </body>
 </html>
