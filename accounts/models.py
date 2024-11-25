@@ -15,7 +15,6 @@ class Profile(models.Model):
     )
 
     date_of_birth = models.DateField(blank=False, null=False)
-    fav_team = models.CharField(max_length=255)
 
     def __str__(self):
         return str(self.user)
