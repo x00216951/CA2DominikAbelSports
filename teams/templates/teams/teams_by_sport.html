@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teams</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <h1>Choose the {{ sport.name }} Team You wish to shop in</h1>
+    <div class="buttons-container">
+        {% for team in teams %}
+        <a href="{% url 'store' sport_name=sport.name team_name=team.name %}" class="button">
+            <img src="{{ team.logo.url }}" alt="{{ team.name }}">
+            <span>{{ team.name }}</span>
+        </a>
+        {% endfor %}
+    </div>
+</body>
+</html>
+
+

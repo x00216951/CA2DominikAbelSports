@@ -5,14 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sports Shop</title>
-
     <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
     <h1>Choose the Sport You Want to Shop In</h1>
     <div class="buttons-container">
         {% for sport in sports %}
-        <a href="/{{ sport.name|lower }}" class="img">
+        <a href="{% url 'teams_by_sport' sport_name=sport.name|lower %}" class="button">
             <img src="{{ sport.image.url }}" alt="{{ sport.name }}">
             <span>{{ sport.name }}</span>
         </a>
