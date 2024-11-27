@@ -1,0 +1,26 @@
+[
+    {
+        "model": "shop.sport",
+        "pk": 4,
+        "fields": {
+            "name": "Football",
+            "image": "sports_images/Football2_RwFFQda.png"
+        }
+    },
+    {
+        "model": "shop.sport",
+        "pk": 5,
+        "fields": {
+            "name": "Basketball",
+            "image": "sports_images/basketball_XAMvrjy.png"
+        }
+    },
+    {
+        "model": "shop.sport",
+        "pk": 6,
+        "fields": {
+            "name": "Baseball",
+            "image": "sports_images/Baseball_UqwN5Wq.png"
+        }
+    }
+]

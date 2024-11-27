@@ -1,0 +1,542 @@
+[
+    {
+        "model": "store.product",
+        "pk": 1,
+        "fields": {
+            "team": 1,
+            "name": "Arsenal adidas 24/25 Authentic Home Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_Jersey.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 2,
+        "fields": {
+            "team": 1,
+            "name": "Arsenal adidas 24/25 Authentic Away Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_away.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 3,
+        "fields": {
+            "team": 1,
+            "name": "Arsenal adidas 24/25 Authentic Third Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_Third.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 4,
+        "fields": {
+            "name": "Arsenal adidas Womens 24/25 Authentic Home Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_Womens_Home.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 5,
+        "fields": {
+            "team": 1,
+            "name": "Arsenal adidas Womens 24/25 Authentic Away Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_womens_away.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 6,
+        "fields": {
+            "id": 6,
+            "team": 1,
+            "name": "Arsenal adidas Womens 24/25 Authentic Third Shirt",
+            "price": 135.0,
+            "image": "store/Arsenal_Womens_Third.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 7,
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Mens Home Authentic Shirt 24/25 White",
+            "price": 150.0,
+            "image": "store/Real_madrid_home.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 8,
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Mens Away Authentic Shirt 24/25 Orange",
+            "price": 150.0,
+            "image": "store/Real_madrid_away_40mKt6D.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        "pk": 9,
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Mens Third Authentic Shirt 24/25 Charcoal",
+            "price": 150.0,
+            "image": "store/Real_madrid_thrid_KLiOEpk.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Womens Home Authentic Shirt 24/25 White",
+            "price": 150.0,
+            "image": "store/Real_madrid_Womens_home.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Womens Away Authentic Shirt 24/25 Orange",
+            "price": 150.0,
+            "image": "store/Real_madrid_womens_away.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 2,
+            "name": "Real Madrid Womens Third Authentic Shirt 24/25 Charcoal",
+            "price": 150.0,
+            "image": "store/Real_madrid_womens_third.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Adult Home Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_womens_home.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Adult Away Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_away.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Adult Third Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_third.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Womens Home Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_home.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Womens Away Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_womens_away.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 3,
+            "name": "Ipswich Town Umbro 2024/25 Womens Third Shirt",
+            "price": 54.95,
+            "image": "store/Ipswich_third_womens.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "Los Angeles Lakers LeBron James #23 Icon Authentic Jersey",
+            "price": 227.95,
+            "image": "store/LA_lakers_icon.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "Los Angeles Lakers LeBron James #23 Statement Authentic Jersey",
+            "price": 227.95,
+            "image": "store/La_laker_statement.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "Los Angeles Lakers LeBron James #23 Association Authentic Jersey",
+            "price": 227.95,
+            "image": "store/La_lakers_association.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "LAKERS CE22 REAVES AUTHENTIC",
+            "price": 227.95,
+            "image": "store/La_lakers_Reaves.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "Los Angeles Lakers Anthony Davis 2021-22 Authentic Moments Mixtape City Edition Jersey",
+            "price": 227.95,
+            "image": "store/LA_lakers_Mixtape.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 4,
+            "name": "Lakers CE23 James Authentic Jersey",
+            "price": 217.95,
+            "image": "store/La_lakers_CE23.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Nike 2022 Icon Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
+            "price": 212.95,
+            "image": "store/Milwaukee_icon.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Nike 2022 Association Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
+            "price": 212.95,
+            "image": "store/Milwaukee_Association.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Jordan 2022 Statement Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
+            "price": 212.95,
+            "image": "store/Milwaukee_statement.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Nike 2024-25 City Edition Giannis Antetokounmpo Milwaukee Bucks Swingman Jersey",
+            "price": 125.95,
+            "image": "store/MIlwaukee_swingman.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Nike Select Series '24 Giannis Antetokounmpo Swingman Jersey",
+            "price": 154.95,
+            "image": "store/Milwaukee_select_series.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 5,
+            "name": "Milwaukee Bucks Nike MVP Select Series Jersey - Giannis Antetokounpo - Mens",
+            "price": 150.0,
+            "image": "store/MIlwaukee_MVP.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Golden State Warriors Icon Edition 2022/23",
+            "price": 104.99,
+            "image": "store/Golden_state_icon.png"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Golden State Warriors Nike Association Swingman Jersey",
+            "price": 105.0,
+            "image": "store/Golden_state_Association.png"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Unisex Jordan Brand Draymond Green Navy Golden State Warriors 2022/23 Swingman Badge Jersey - Statement Edition",
+            "price": 149.0,
+            "image": "store/Golden_state_dreymond.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Unisex Nike Stephen Curry White Golden State Warriors 2024/25 Swingman Player Jersey - Classic Edition",
+            "price": 148.0,
+            "image": "store/Golden_state_swingman.jpg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Men's Mitchell & Ness Stephen Curry Navy Golden State Warriors Hardwood Classics Swingman Jersey",
+            "price": 134.99,
+            "image": "store/Golden_state_Curry_Ness.jpg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 6,
+            "name": "Unisex Nike Stephen Curry Black Golden State Warriors Swingman Badge Player Jersey - City Edition",
+            "price": 149.99,
+            "image": "store/Golden_state_Black_gold.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Shohei Ohtani Nike Royal 2024 World Series Champions Alternate Limited Player Jersey",
+            "price": 194.99,
+            "image": "store/LA_dodgers_Blue.jpg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Freddie Freeman Nike White 2024 World Series Champions Home Replica Player Jersey",
+            "price": 154.99,
+            "image": "store/LA_dodgers_white.jpg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Freddie Freeman Nike Cream 2024 World Series Champions City Connect Limited Player Jersey",
+            "price": 194.99,
+            "image": "store/LA_dodgers_cream.png"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Mookie Betts Majestic Royal Big & Tall Replica Player Jersey",
+            "price": 119.99,
+            "image": "store/LA_dodgers_Big_and_Tall.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Mookie Betts Profile Black Big & Tall Pop Fashion Player Jersey",
+            "price": 89.99,
+            "image": "store/LA_dodgers_Black_Blue.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 7,
+            "name": "Men's Los Angeles Dodgers Stitches Light Blue Cooperstown Collection Team Jersey",
+            "price": 59.99,
+            "image": "store/LA_dodgers_light_blue.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Men's Chicago White Sox Eloy Jimenez Nike White Home Replica Player Name Jersey",
+            "price": 134.99,
+            "image": "store/Chicago_white_sox_white.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Men's Chicago White Sox Nike Black Alternate Limited  Jersey",
+            "price": 199.99,
+            "image": "store/Chicago_white_sox_black.jpg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Men's Chicago White Sox Tim Anderson Nike Black City Connect Replica Player Jersey",
+            "price": 159.99,
+            "image": "store/Chicago_white_sox_city_connect.png"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Men's Chicago White Sox Nike Cream Cooperstown Collection Limited Jersey",
+            "price": 154.99,
+            "image": "store/Chicago_white_sox_cream.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Men's Chicago White Sox Nike White Home Replica Team Jersey",
+            "price": 439.99,
+            "image": "store/Chicago_white_sox_hockey.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 8,
+            "name": "Mens Chicago White Sox American League Nike Cream 2024 MLB All-Star Game Limited Jersey",
+            "price": 124.99,
+            "image": "store/Chicago_white_sox_american_league.png"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Jackson Merrill Nike White Home Limited Jersey",
+            "price": 174.99,
+            "image": "store/San_padres_white.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Fernando Tatis Jr. Nike Tan Alternate Limited Player Jersey",
+            "price": 174.99,
+            "image": "store/San_padres_brown.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Manny Machado Nike White City Connect Limited Player Jersey",
+            "price": 174.99,
+            "image": "store/San_padres_city_connect.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Joe Musgrove Nike Camo USMC Alternate Replica Player Jersey",
+            "price": 144.99,
+            "image": "store/San_padres_camo.jpeg"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Profile Black Big & Tall Pop Fashion Jersey",
+            "price": 79.99,
+            "image": "store/San_padres_big_and_tall.webp"
+        }
+    },
+    {
+        "model": "store.product",
+        
+        "fields": {
+            "team": 9,
+            "name": "Men's San Diego Padres Majestic Navy/White Authentic Collection On-Field 3/4-Sleeve Batting Practice Jersey",
+            "price": 90.99,
+            "image": "store/San_padres_blue.webp"
+        }
+    }
+]

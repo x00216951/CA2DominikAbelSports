@@ -5,7 +5,7 @@
             <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <ul class="navbar-nav me-auto">
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
                         data-bs-toggle="dropdown" aria-expanded="false">
@@ -13,7 +13,7 @@
                     </a>
                 </li>
                 <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <ul class="navbar-nav me-auto mb-2">
                       {% if user.is_authenticated %}
                     </ul>
                     <div class="mr-auto">
@@ -54,7 +54,7 @@
                         {% else %}
                       </ul>
                     </div>
-                    <div class="mr-auto">
+                    <div class="me-auto">
                       <form class="form d-flex">
                         <a href="{% url 'login' %}" class="btn btn-outline-secondary">Log in</a>
                       </form>
