@@ -33,6 +33,7 @@
         "model": "store.product",
         "pk": 4,
         "fields": {
+            "team": 1,
             "name": "Arsenal adidas Womens 24/25 Authentic Home Shirt",
             "price": 135.0,
             "image": "store/Arsenal_Womens_Home.webp"
@@ -52,7 +53,6 @@
         "model": "store.product",
         "pk": 6,
         "fields": {
-            "id": 6,
             "team": 1,
             "name": "Arsenal adidas Womens 24/25 Authentic Third Shirt",
             "price": 135.0,
@@ -91,7 +91,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 10,
         "fields": {
             "team": 2,
             "name": "Real Madrid Womens Home Authentic Shirt 24/25 White",
@@ -101,7 +101,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 11,
         "fields": {
             "team": 2,
             "name": "Real Madrid Womens Away Authentic Shirt 24/25 Orange",
@@ -111,7 +111,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 12,
         "fields": {
             "team": 2,
             "name": "Real Madrid Womens Third Authentic Shirt 24/25 Charcoal",
@@ -121,7 +121,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 13,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Adult Home Shirt",
@@ -131,7 +131,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 14,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Adult Away Shirt",
@@ -141,7 +141,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 15,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Adult Third Shirt",
@@ -151,7 +151,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 16,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Womens Home Shirt",
@@ -161,7 +161,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 17,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Womens Away Shirt",
@@ -171,7 +171,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 18,
         "fields": {
             "team": 3,
             "name": "Ipswich Town Umbro 2024/25 Womens Third Shirt",
@@ -181,7 +181,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 19,
         "fields": {
             "team": 4,
             "name": "Los Angeles Lakers LeBron James #23 Icon Authentic Jersey",
@@ -191,7 +191,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 20,
         "fields": {
             "team": 4,
             "name": "Los Angeles Lakers LeBron James #23 Statement Authentic Jersey",
@@ -201,7 +201,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 21,
         "fields": {
             "team": 4,
             "name": "Los Angeles Lakers LeBron James #23 Association Authentic Jersey",
@@ -211,7 +211,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 22,
         "fields": {
             "team": 4,
             "name": "LAKERS CE22 REAVES AUTHENTIC",
@@ -221,7 +221,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 23,
         "fields": {
             "team": 4,
             "name": "Los Angeles Lakers Anthony Davis 2021-22 Authentic Moments Mixtape City Edition Jersey",
@@ -231,7 +231,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 24,
         "fields": {
             "team": 4,
             "name": "Lakers CE23 James Authentic Jersey",
@@ -241,7 +241,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 26,
         "fields": {
             "team": 5,
             "name": "Nike 2022 Icon Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
@@ -251,7 +251,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 28,
         "fields": {
             "team": 5,
             "name": "Nike 2022 Association Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
@@ -261,7 +261,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 29,
         "fields": {
             "team": 5,
             "name": "Jordan 2022 Statement Edition Giannis Antetokounmpo Milwaukee Bucks Authentic Jersey",
@@ -271,7 +271,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 30,
         "fields": {
             "team": 5,
             "name": "Nike 2024-25 City Edition Giannis Antetokounmpo Milwaukee Bucks Swingman Jersey",
@@ -281,7 +281,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 31,
         "fields": {
             "team": 5,
             "name": "Nike Select Series '24 Giannis Antetokounmpo Swingman Jersey",
@@ -291,7 +291,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 32,
         "fields": {
             "team": 5,
             "name": "Milwaukee Bucks Nike MVP Select Series Jersey - Giannis Antetokounpo - Mens",
@@ -301,7 +301,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 33,
         "fields": {
             "team": 6,
             "name": "Golden State Warriors Icon Edition 2022/23",
@@ -311,7 +311,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 34,
         "fields": {
             "team": 6,
             "name": "Golden State Warriors Nike Association Swingman Jersey",
@@ -321,7 +321,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 35,
         "fields": {
             "team": 6,
             "name": "Unisex Jordan Brand Draymond Green Navy Golden State Warriors 2022/23 Swingman Badge Jersey - Statement Edition",
@@ -331,7 +331,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 36,
         "fields": {
             "team": 6,
             "name": "Unisex Nike Stephen Curry White Golden State Warriors 2024/25 Swingman Player Jersey - Classic Edition",
@@ -341,7 +341,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 37,
         "fields": {
             "team": 6,
             "name": "Men's Mitchell & Ness Stephen Curry Navy Golden State Warriors Hardwood Classics Swingman Jersey",
@@ -351,7 +351,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 38,
         "fields": {
             "team": 6,
             "name": "Unisex Nike Stephen Curry Black Golden State Warriors Swingman Badge Player Jersey - City Edition",
@@ -361,7 +361,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 39,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Shohei Ohtani Nike Royal 2024 World Series Champions Alternate Limited Player Jersey",
@@ -371,7 +371,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 40,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Freddie Freeman Nike White 2024 World Series Champions Home Replica Player Jersey",
@@ -381,7 +381,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 41,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Freddie Freeman Nike Cream 2024 World Series Champions City Connect Limited Player Jersey",
@@ -391,7 +391,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 42,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Mookie Betts Majestic Royal Big & Tall Replica Player Jersey",
@@ -401,7 +401,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 43,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Mookie Betts Profile Black Big & Tall Pop Fashion Player Jersey",
@@ -411,7 +411,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 44,
         "fields": {
             "team": 7,
             "name": "Men's Los Angeles Dodgers Stitches Light Blue Cooperstown Collection Team Jersey",
@@ -421,7 +421,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 45,
         "fields": {
             "team": 8,
             "name": "Men's Chicago White Sox Eloy Jimenez Nike White Home Replica Player Name Jersey",
@@ -431,7 +431,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 46,
         "fields": {
             "team": 8,
             "name": "Men's Chicago White Sox Nike Black Alternate Limited  Jersey",
@@ -441,7 +441,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 47,
         "fields": {
             "team": 8,
             "name": "Men's Chicago White Sox Tim Anderson Nike Black City Connect Replica Player Jersey",
@@ -451,7 +451,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 48,
         "fields": {
             "team": 8,
             "name": "Men's Chicago White Sox Nike Cream Cooperstown Collection Limited Jersey",
@@ -461,7 +461,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 49,
         "fields": {
             "team": 8,
             "name": "Men's Chicago White Sox Nike White Home Replica Team Jersey",
@@ -471,7 +471,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 50,
         "fields": {
             "team": 8,
             "name": "Mens Chicago White Sox American League Nike Cream 2024 MLB All-Star Game Limited Jersey",
@@ -481,7 +481,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 51,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Jackson Merrill Nike White Home Limited Jersey",
@@ -491,7 +491,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 52,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Fernando Tatis Jr. Nike Tan Alternate Limited Player Jersey",
@@ -501,7 +501,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 53,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Manny Machado Nike White City Connect Limited Player Jersey",
@@ -511,7 +511,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 54,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Joe Musgrove Nike Camo USMC Alternate Replica Player Jersey",
@@ -521,7 +521,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 55,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Profile Black Big & Tall Pop Fashion Jersey",
@@ -531,7 +531,7 @@
     },
     {
         "model": "store.product",
-        
+        "pk": 56,
         "fields": {
             "team": 9,
             "name": "Men's San Diego Padres Majestic Navy/White Authentic Collection On-Field 3/4-Sleeve Batting Practice Jersey",
