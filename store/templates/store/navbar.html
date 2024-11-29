@@ -7,7 +7,7 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto">
                 <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                    <a class="nav-link dropdown-toggle" href="{% url 'store:store' %}" id="navbarDropdown" role="button"
                         data-bs-toggle="dropdown" aria-expanded="false">
                         Shop
                     </a>
@@ -28,31 +28,32 @@
                             aria-expanded="false"> {{ user.username }} </a>
                           <ul class="dropdown-menu dropdown-menu-end">
                             {% if user.profile %}
-                            <li><a class="dropdown-item" href="{% url 'show_profile' user.profile.pk %}">View Profile</a></li>
-                            <li><a class="dropdown-item" href="{% url 'edit_profile' user.profile.pk %}">Edit Profile</a></li>
-                            <li><a class="dropdown-item" href="{% url 'password_change' %}">Change password</a></li>
-                            <li>
-                              <hr class="dropdown-divider" />
-                            </li>
-                            <li>
-                              <form method="post" action="{% url 'logout' %}" style="display: inline">
-                                {% csrf_token %}
-                                <a href="#" onclick="event.preventDefault(); this.closest('form').submit();" class="dropdown-item"
-                                  style="color: black; cursor: pointer">Logout</a>
-                              </form>
-                            </li>
+                              <li><a class="dropdown-item" href="{% url 'show_profile' user.profile.pk %}">View Profile</a></li>
+                              <li><a class="dropdown-item" href="{% url 'edit_profile' user.profile.pk %}">Edit Profile</a></li>
+                              <li><a class="dropdown-item" href="{% url 'password_change' %}">Change password</a></li>
+                              <li><a class="dropdown-item" href="{% url 'order:order_history' %}">Your Orders</a></li>
+                              <li>
+                                <hr class="dropdown-divider" />
+                              </li>
+                              <li>
+                                <form method="post" action="{% url 'logout' %}" style="display: inline">
+                                  {% csrf_token %}
+                                  <a href="#" onclick="event.preventDefault(); this.closest('form').submit();" class="dropdown-item"
+                                    style="color: black; cursor: pointer">Logout</a>
+                                </form>
+                              </li>
                             {%else%}
-                            <li><a class="dropdown-item" href="{% url 'password_change' %}">Change password</a></li>
-                            <li>
-                              <hr class="dropdown-divider" />
-                            </li>
-                            <li>
-                              <form method="post" action="{% url 'logout' %}" style="display: inline">
-                                {% csrf_token %}
-                                <a href="#" onclick="event.preventDefault(); this.closest('form').submit();" class="dropdown-item"
-                                  style="color: black; cursor: pointer">Logout</a>
-                              </form>
-                            </li>
+                              <li><a class="dropdown-item" href="{% url 'password_change' %}">Change password</a></li>
+                              <li>
+                                <hr class="dropdown-divider" />
+                              </li>
+                              <li>
+                                <form method="post" action="{% url 'logout' %}" style="display: inline">
+                                  {% csrf_token %}
+                                  <a href="#" onclick="event.preventDefault(); this.closest('form').submit();" class="dropdown-item"
+                                    style="color: black; cursor: pointer">Logout</a>
+                                </form>
+                              </li>
                             {%endif%}
                           </ul>
                         </li>

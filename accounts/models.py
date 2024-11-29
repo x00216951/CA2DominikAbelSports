@@ -2,7 +2,7 @@ from django.db import models
 from django.contrib.auth.models import AbstractUser
 from django.contrib.auth import get_user_model
 from django.urls import reverse
-from store.models import Product
+from teams.models import Team
 
 
 class CustomUser(AbstractUser):
@@ -16,7 +16,7 @@ class Profile(models.Model):
     )
 
     date_of_birth = models.DateField(blank=False, null=False)
-    fav_teams = models.ManyToManyField(Product)
+    fav_teams = models.ManyToManyField(Team)
 
     def __str__(self):
         return str(self.user)

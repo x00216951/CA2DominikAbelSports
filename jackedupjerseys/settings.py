@@ -43,6 +43,8 @@ INSTALLED_APPS = [
     'search_app',
     # local apps
     'accounts',
+    'cart',
+    'order',
     # 3rd party apps
     'crispy_forms',
     'crispy_bootstrap5',
@@ -56,6 +58,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'middleware.no_cache.NoCacheMiddleware',
 ]
 
 ROOT_URLCONF = 'jackedupjerseys.urls'
@@ -139,7 +142,10 @@ CRISPY_ALLOWED_TEMPLATE_PACKS = 'bootstrap5'
 CRISPY_TEMPLATE_PACK = 'bootstrap5'
 
 AUTH_USER_MODEL = "accounts.CustomUser"
-LOGIN_REDIRECT_URL = ""
-LOGOUT_REDIRECT_URL = ""
+LOGIN_REDIRECT_URL = "home"
+LOGOUT_REDIRECT_URL = "home"
 
 EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
+
+STRIPE_SECRET_KEY = 'sk_test_51QMHxbRsl6g2B7GmWliuEanl3WegD82g0rkDgx5xIEXVTgQbJi1Bzpn83ADGJuGSPvDJCz4pK1gxVgTsYcyctc5I00OLtR7PLf'
+STRIPE_PUBLISHABLE_KEY = 'pk_test_51QMHxbRsl6g2B7GmTT354GlmRYhMLv04iPkdHiTDH1OmfpiIugpqPxjyTSiPIh8kWXog03WwmWurtSh5vEVxJmG100oJ7Dtcms'
