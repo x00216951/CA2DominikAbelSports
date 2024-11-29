@@ -1,0 +1,54 @@
+{% extends "store/main.html" %}
+{% load static %}
+
+{% block metadescription %}
+    {{ product.description|truncatewords:155 }}
+{% endblock %}
+
+{% block title %}
+    {{ product.name }} - Perfect Jersey Store
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row mt-4">
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 text-center">
+            <div style="min-width:18rem;">
+                <img src="{{ product.image.url }}" alt="{{ product.name }}" class="img-fluid">
+            </div>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+            <div>
+                <h1 class="my_prod_title">{{ product.name }}</h1>
+                <p class="h4 text-muted">€{{ product.price }}</p>
+
+                <div class="size-selector">
+                    <span>Size</span>
+                    <div class="sizes">
+                      <button class="size active">S</button>
+                      <button class="size">M</button>
+                      <button class="size">L</button>
+                      <button class="size">XL</button>
+                      <button class="size">2XL</button>
+                      <button class="size">3XL</button>
+                      <button class="size">4XL</button>
+                      <button class="size">5XL</button>
+                      <button class="size">6XL</button>
+                    </div>
+                  </div>
+                  
+                <p class="my_title">Product Description</p>
+                <div class="text-justify my_prod_text">
+                    <p>{{ product.description }}</p>
+                </div>
+
+                {% if product.stock == 0 %}
+                    <p class="text-justify my_prod_text"><strong>Out of Stock</strong></p>
+                {% else %}
+                    <a class="btn btn-secondary" href="#">Add to Cart</a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

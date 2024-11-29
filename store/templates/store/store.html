@@ -1,23 +1,25 @@
 {% extends 'store/main.html' %}
 {% load static %}
 {% block content %}
-<div class="row">
-    {% for product in products %}
-    <div class="col-lg-4">
-        {% if product.image %}
-        <img class="thumbnail" src="{{ product.image.url }}" alt="{{ product.name }}">
-        {% else %}
-        <img class="thumbnail" src="{% static 'images/placeholder.png' %}">
-        {% endif %}
-        <div class="box-element product">
-            <h6><strong>{{ product.name }}</strong></h6>
-            <hr>
-            <button class="btn btn-outline-secondary add-btn">Add to Cart</button>
-            <a class="btn btn-outline-success" href="#">View</a>
-            <h4 style="display: inline-block; float:right"><strong>{{ product.price|floatformat:2 }}</strong></h4>
+<div class="container">
+    <div class="row mx-auto">
+        {% for product in products %}
+        <div class="col-9 col-sm-12 col-md-4 col-lg-4 my_bottom_margin">
+            <div class="card text-center" style="min-width: 18rem;">
+                {% if product.image %}
+                <a href="#"><img class="card-img-top my_image" src="{{ product.image.url }}" alt="{{ product.name }}"></a>
+                {% else %}
+                <a href="#"><img class="card-img-top my_image" src="{% static 'images/placeholder.png' %}" alt="Placeholder"></a>
+                {% endif %}
+                <div class="card-body">
+                    <h4><strong>{{ product.name }}</strong></h4>
+                </div>
+                <button class="btn btn-outline-secondary add-btn">Add to Cart</button>
+                <a class="btn btn-outline-success" href="{% url 'product_detail' product.id %}">View</a>
+            </div>
         </div>
+        {% endfor %}
     </div>
-    {% endfor %}
 </div>
 {% endblock content %}
 

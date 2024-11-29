@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'shop',
     'teams',
     'store',
+    'search_app',
     # local apps
     'accounts',
     # 3rd party apps

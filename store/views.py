@@ -1,5 +1,7 @@
 from django.shortcuts import render
 from .models import *
+from django.shortcuts import get_object_or_404
+
 
 # Create your views here.
 def store(request):
@@ -14,3 +16,7 @@ def cart(request):
 def checkout(request):
     context = {}
     return render(request, 'store/checkout.html', context)
+
+def product_detail(request, id):
+    product = get_object_or_404(Product, id=id)
+    return render(request, 'store/product_detail.html', {'product': product})
