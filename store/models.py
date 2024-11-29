@@ -11,6 +11,9 @@ class Product(models.Model):
     name = models.CharField(max_length=200)
     price = models.FloatField()
     image = models.ImageField(upload_to='store/', null=True, blank=True)
+    description = models.TextField(blank = True)
+    stock = models.IntegerField(null=True, blank=True)
+    available = models.BooleanField(default=True)
 
 
     def __str__(self):
