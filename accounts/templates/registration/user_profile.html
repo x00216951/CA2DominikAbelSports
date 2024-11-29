@@ -1,12 +1,16 @@
 {% extends 'store/main.html' %}
-{% load static %} 
+{% load static %}
 {% block title %}User Profile{% endblock title %}
 <h1>{{user.username}}</h1>
 {% block content %}
     <p>Date Of Birth:{{ user.profile.date_of_birth }}</p>
+
     <div>
-        {% for team in user.profile.fav_teams %}
-            <img src="{{team.logo.url}}" alt="">
+        {% for team in profile.fav_teams.all %}
+            <img src="{{ team.logo.url }}" alt="{{ team.name }}" style="width:100px;height:auto;">
+            {{ team.name }}
+            {% empty %}
+                <li>No favorite teams added yet.</li>
         {% endfor %}
     </div>
 {% endblock content %}
