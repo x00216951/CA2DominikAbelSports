@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     # local apps
     'accounts',
     'cart',
+    'order',
     # 3rd party apps
     'crispy_forms',
     'crispy_bootstrap5',
