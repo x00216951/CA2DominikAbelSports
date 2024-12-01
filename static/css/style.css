@@ -144,6 +144,9 @@ body {
 .nav-link {
 	color: white;
 }
+.nav-link:hover {
+	color: black;
+}
 .navbar-nav {
 	align-items: center;
 

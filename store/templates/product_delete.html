@@ -1,0 +1,10 @@
+{% extends "store/main.html" %}
+{% block content %}
+<h1>Remove Jersey</h1>
+<form action="" method="post">{% csrf_token %}
+<p>Are you certain that you want to remove this Jersey?</p>
+<p>{{ product.name }}</p>
+<img src="{{product.image.url}}" class="custom_image">
+<button class="btn btn-danger ms-2" type="submit">Confirm</button>
+</form>
+{% endblock content %}

@@ -26,8 +26,8 @@ def add_cart(request, product_id):
         cart.save()
     try:
         cart_item = CartItem.objects.get(product=product, cart=cart)
-        # if (cart_item.quantity < cart_item.product.stock):
-        cart_item.quantity +=1
+        if (cart_item.quantity < cart_item.product.stock):
+            cart_item.quantity +=1
         cart_item.save()
     except CartItem.DoesNotExist:
         cart_item = CartItem.objects.create(product=product, quantity=1,cart=cart)
@@ -201,9 +201,9 @@ def create_order(request):
                 )
                 oi.save()
                 '''Reduce stock when order is placed or saved'''
-                # product = Product.objects.get(id=item.product.id)
-                # product.stock = int(item.product.stock - item.quantity)
-                # product.save()
+                product = Product.objects.get(id=item.product.id)
+                product.stock = int(item.product.stock - item.quantity)
+                product.save()
 
                 if voucher != None:
                     discount = (oi.price*(voucher.discount/Decimal('100')))

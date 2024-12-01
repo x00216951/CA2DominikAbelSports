@@ -1,7 +1,7 @@
 {% extends 'store/main.html' %}
 {% load static %}
 {% block content %}
-    <h1 class="text-center">Choose the {{ sport.name }} Team You are interested in</h1>
+    <h1 class="text-center">Choose one of our partnered {{ sport.name }} Teams You are interested in</h1>
     <div class="buttons-container">
         {% for team in teams %}
         <a href="{% url 'store' sport_name=sport.name team_name=team.name %}" class="button">

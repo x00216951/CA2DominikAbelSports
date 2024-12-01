@@ -10,5 +10,5 @@
   {{ form | crispy }}
   <button class="btn btn-success ml-2" type="submit">Log In</button>
 </form>
-<p>Dont have an account? <a href="{% url 'signup' %}" class="btn btn-primary ms-2">Sign Up here</a>. | <a href="{% url 'password_reset' %}">Forgot my Password</a></p>
+<p>Dont have an account? <a href="{% url 'signup' %}">Sign Up here</a>. | <a href="{% url 'password_reset' %}">Forgot my Password</a></p>
 {% endblock content %}

@@ -19,5 +19,5 @@ class Product(models.Model):
     def __str__(self):
         return self.name
     
-    def get_abdolute_url(self):
-        return reverse('product_detail', args=[self.id])
+    def get_absolute_url(self):
+        return reverse('store:product_detail', args=[self.id])
