@@ -38,6 +38,9 @@
             <a class="nav-link btn dropdown-toggle btn-outline-warning" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
               {{ user.username }} <i class="fa-regular fa-user"></i></a>
             <ul class="dropdown-menu dropdown-menu-end">
+              {% if user.is_staff %}
+              <li><a class="dropdown-item" href="{% url 'manager' %}">Manager Page</a></li>
+              {% endif %}
               {% if user.profile %}
               <li><a class="dropdown-item" href="{% url 'show_profile' user.profile.pk %}">View Profile</a></li>
               <li><a class="dropdown-item" href="{% url 'edit_profile' user.profile.pk %}">Edit Profile</a></li>

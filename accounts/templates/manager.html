@@ -1,0 +1,17 @@
+{% extends 'store/main.html' %}
+{% load static %}
+{% block title %}Manager Page{% endblock title %}
+{% block content %}
+    <h1>Welcome Manager {{user.username}}</h1>
+    <h2>Here are your available actions:</h2>
+    <ul class="manager_actions">
+        <li class="vouchers">
+            <h3>Vouchers:</h3>
+            <a class="btn btn-success" href="{% url 'voucher:voucher_list' %}">View Vouchers</a>
+        </li>
+        <li class="products">
+            <h3>Jerseys:</h3>
+            <a class="btn btn-primary" href="{% url 'store:new_product' %}"><i class="fa-solid fa-square-plus"></i> Add Jersey</a>
+        </li>
+    </ul>
+{% endblock content %}

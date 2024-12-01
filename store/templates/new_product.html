@@ -1,5 +1,6 @@
 {% extends 'store/main.html' %}
 {% load static %}
+{% block title %}Add Product{% endblock title %}
 {% load crispy_forms_tags%}
 {% block content %}
 <h1>New Product</h1>
@@ -7,5 +8,6 @@
     {% csrf_token %}
     {{ form|crispy }}
     <button class="btn btn-success ml-2" type="submit">Save</button>
+    <a class="btn btn-warning" href="{% url 'manager' %}">Return</a>
 </form>
 {% endblock content %}

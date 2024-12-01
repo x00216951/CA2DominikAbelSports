@@ -214,3 +214,7 @@ body {
 	border-top-right-radius: 0%;
 	border-bottom-right-radius: 0%;
 }
+
+.voucher_table, .voucher_header, .voucher_data {
+	border: 1px solid #f5f5f5;
+}

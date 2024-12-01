@@ -1,0 +1,12 @@
+{% extends 'store/main.html' %}
+{% load crispy_forms_tags%}
+{% block title %}Edit Voucher{% endblock title %}
+{% block content %}
+    <h1>Edit Jersey</h1>
+    <form action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form|crispy }}
+        <button class="btn btn-success ml-2" type="submit">Save</button>
+        <a href="{% url 'voucher:voucher_delete' voucher.pk %}" class="btn btn-danger ml-2">Delete Voucher</a>
+    </form>
+{% endblock content %}

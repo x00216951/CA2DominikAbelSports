@@ -1,0 +1,30 @@
+{% extends 'store/main.html' %}
+{% load static %}
+{% block title %}All Vouchers{% endblock title %}
+{% block content %}
+<table class="voucher_table">
+    <tr>
+        <th class="voucher_header">Code</th>
+        <th class="voucher_header">Valid From</th>
+        <th class="voucher_header">Valid To</th>
+        <th class="voucher_header">Discount</th>
+        <th class="voucher_header">Active</th>
+        <th class="voucher_header">Actions</th>
+    </tr>
+    {% for voucher in voucher_list %}
+        <tr>
+            <td class="voucher_data">{{voucher.code}}</td>
+            <td class="voucher_data">{{voucher.valid_from}}</td>
+            <td class="voucher_data">{{voucher.valid_to}}</td>
+            <td class="voucher_data">{{voucher.discount}}</td>
+            <td class="voucher_data">{{voucher.active}}</td>
+            <td class="voucher_data" style="text-align: center;">
+                <a href="{% url 'voucher:voucher_edit' voucher.pk %}"><i class="fa-regular fa-pen-to-square"></i></a>
+                <a href="{% url 'voucher:voucher_delete' voucher.pk %}"><i class="fa-regular fa-square-minus" style="color: red;"></i></a>
+            </td>
+        </tr>
+    {% endfor %}
+</table>
+<a class="btn btn-primary ml-2" href="{% url 'voucher:voucher_new' %}"><i class="fa-solid fa-square-plus"></i>Add Voucher</a>
+<a class="btn btn-success ml-2" href="{% url 'manager' %}">Return</a>
+{% endblock content %}

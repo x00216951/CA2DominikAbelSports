@@ -56,10 +56,16 @@ def cart_detail(request, total=0, counter=0, cart_items = None):
     try:
         voucher_id = request.session.get('voucher_id')
         voucher = Voucher.objects.get(id=voucher_id)
+        print("Total:",total)
+        print('Voucher_id',voucher_id)
         if voucher != None:
-            discount = (total*(voucher.discount/Decimal('100')))
+            print("before Discount")
+            discount = (total*(voucher.discount/Decimal(100)))
+            print("after Discount calc")
             new_total = (total - discount)
+            print(new_total)
             stripe_total = int(new_total * 100)
+            print(stripe_total)
     except:
         ObjectDoesNotExist
         pass
