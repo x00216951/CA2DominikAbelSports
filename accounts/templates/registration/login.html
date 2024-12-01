@@ -7,7 +7,7 @@
 <h2>Log In</h2>
 <form method="post">
   {% csrf_token %}
-  {{ form.as_p }}
+  {{ form | crispy }}
   <button class="btn btn-success ml-2" type="submit">Log In</button>
 </form>
 <p>Dont have an account? <a href="{% url 'signup' %}" class="btn btn-primary ms-2">Sign Up here</a>. | <a href="{% url 'password_reset' %}">Forgot my Password</a></p>
