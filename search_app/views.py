@@ -10,7 +10,7 @@ class SearchResultsListView(ListView):
     def get_queryset(self):
         query = self.request.GET.get('q', '').strip()
         if query:
-            return Product.objects.filter(Q(name__icontains=query) |Q(team__name__icontains=query))
+            return Product.objects.filter(Q(name__icontains=query) | Q(team__name__icontains=query) | Q(team__sport__name__icontains=query))
         return Product.objects.none()
 
 
