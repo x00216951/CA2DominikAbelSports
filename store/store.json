@@ -1,110 +1,5 @@
 [
     {
-        "model": "shop.sport",
-        "pk": 4,
-        "fields": {
-            "name": "Football",
-            "image": "sports_images/Football2_RwFFQda.png"
-        }
-    },
-    {
-        "model": "shop.sport",
-        "pk": 5,
-        "fields": {
-            "name": "Basketball",
-            "image": "sports_images/basketball_XAMvrjy.png"
-        }
-    },
-    {
-        "model": "shop.sport",
-        "pk": 6,
-        "fields": {
-            "name": "Baseball",
-            "image": "sports_images/Baseball_UqwN5Wq.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 1,
-        "fields": {
-            "sport": 4,
-            "name": "Arsenal",
-            "logo": "teams/Arsenal.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 2,
-        "fields": {
-            "sport": 4,
-            "name": "Real Madrid",
-            "logo": "teams/real-madrid-logo-png-24643.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 3,
-        "fields": {
-            "sport": 4,
-            "name": "Ipswich Town",
-            "logo": "teams/Ipswich_town.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 4,
-        "fields": {
-            "sport": 5,
-            "name": "LA Lakers",
-            "logo": "teams/La_Lakers.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 5,
-        "fields": {
-            "sport": 5,
-            "name": "Milwaukee Bucks",
-            "logo": "teams/toppng.com-milwaukee-bucks-football-logo-png-500x500.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 6,
-        "fields": {
-            "sport": 5,
-            "name": "Golden State Warriors",
-            "logo": "teams/Golden_state_warriors.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 7,
-        "fields": {
-            "sport": 6,
-            "name": "LA Dodgers",
-            "logo": "teams/La_dodgers.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 8,
-        "fields": {
-            "sport": 6,
-            "name": "Chicago White Sox",
-            "logo": "teams/chicago-white-sox-logo-emblem-label-text-symbol-trademark-transparent-png-290926.png"
-        }
-    },
-    {
-        "model": "teams.team",
-        "pk": 9,
-        "fields": {
-            "sport": 6,
-            "name": "San Diego Padres",
-            "logo": "teams/San_diego_padres.png"
-        }
-    },
-    {
         "model": "store.product",
         "pk": "0c7348a3-3bb1-4f9d-8970-6cca51b21509",
         "fields": {
@@ -113,7 +8,7 @@
             "price": 54.95,
             "image": "store/Ipswich_third_womens.webp",
             "description": "ALWAYS SUFFOLK\r\n\r\nThe 2024/25 Third Shirt designed in conjunction with Ed Sheeran is a true love letter to Suffolk.\r\n\r\nThe colour is inspired by �Suffolk Pink� the colour of numerous cottages scattered throughout the county, the graduated colour hints to the Suffolk sunset.\r\n\r\nA silhouette of famous Suffolk landmarks Framlingham Castle and The Wolsey Gate runs across the top of the shirt.\r\n\r\nA wave made up of 6 lines represents the 60 mile historic Suffolk Coastal Path which stretches the coastline all the way from Felixstowe to Lowestoft.\r\n\r\nSoundwaves created from the cheer of the crowd as players run out of the tunnel means the roar of Portman Road is taken with you across the country.\r\n\r\n�Ed Sheeran x Ipswich Town� adorns the inside neck whilst an Ipswich Town heart motif takes its place on the back of the shirt.",
-            "stock": 10,
+            "stock": 9,
             "available": true
         }
     },
@@ -769,6 +664,19 @@
     },
     {
         "model": "store.product",
+        "pk": "ef19c707-2b4e-4825-acd1-86e2144a38f9",
+        "fields": {
+            "team": 2,
+            "name": "Madrid Jersey Cool",
+            "price": 500.0,
+            "image": "",
+            "description": "It is a Jersey from the most bestest team I can think off",
+            "stock": 50,
+            "available": true
+        }
+    },
+    {
+        "model": "store.product",
         "pk": "f010645f-e3e8-4c3c-9bf1-145b26c90cd1",
         "fields": {
             "team": 9,
@@ -806,5 +714,4 @@
             "available": true
         }
     }
-    
 ]

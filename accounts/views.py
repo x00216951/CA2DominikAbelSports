@@ -18,6 +18,7 @@ class SignUpView(CreateView):
         # Add user to the Customer group
         customer_group, created = Group.objects.get_or_create(name='Customer')
         self.object.groups.add(customer_group)
+        return response
 
 class ProfileCreateView(LoginRequiredMixin, CreateView):
     model = Profile
