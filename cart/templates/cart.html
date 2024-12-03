@@ -94,8 +94,7 @@
                 <tr class="subtotal">
                     <td>Total</td>
                     <td colspan="4"></td>
-                    <td class="num">€{{ total|
-                        floatformat:"2" }}</td>
+                    <td class="num">€{{ total|floatformat:"2" }}</td>
                 </tr>
                 <tr>
                     <td>
@@ -142,9 +141,7 @@
         <p style="color: red;">Error: {{ error }}</p>
         {% endif %}
         <div class="mx-auto">
-            <a href="{% url 'store:store' %}" class="btn btn-secondary btn-block
-                my_custom_button">Continue
-                Shopping</a>
+            <a href="{% url 'store:store' %}" class="btn btn-secondary btn-block my_custom_button">Continue Shopping</a>
         </div>
     </div>
 </div>
